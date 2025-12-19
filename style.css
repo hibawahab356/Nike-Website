@@ -1,0 +1,117 @@
+*{
+   margin: 0%;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+/* nav */
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff9f4;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15) !important;
+    padding: 0 86px;
+}
+header .logo{
+    display: flex;
+    width: 20%;
+    align-items: center;
+
+}
+
+header .logo .logoimg {
+    width: 50%;
+    
+}
+
+header .logo img {
+    width: 100%;
+    
+}
+header .content{
+    width: 50%;
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+}
+.nav-links li{
+    list-style: none;
+}
+.nav-links li a{
+    text-decoration: none;
+    color: black;
+}
+.nike{
+    color: orange;
+}
+
+.icon{
+    display: none;
+}
+
+
+/* shoes start */
+.hero{
+    display: flex;
+    width: 100%;
+    
+    align-items: center;
+    gap: 50px;
+}
+.hero .shoe{
+    width: 40%;
+
+}
+.hero .shoe img{
+    width: 100%;
+    
+}
+
+.hero .lines{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hero .lines button{
+    width: 25%;
+    background-color: rgb(36, 36, 230);
+    color: white;
+    outline: none;
+    border: none;
+    padding: 17px 0;
+    border-radius: 6px;
+
+}
+   
+.hero .lines button span{
+    text-transform: uppercase;
+}
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:480px) {
+    .icon{
+        display: block;
+    }
+
+    nav{
+        display: none;
+    }
+
+    .nav-links{
+     display: block;
+    }
+}
